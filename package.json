@@ -1,0 +1,12 @@
+{
+  "name": "gms-frontend",
+  "version": "1.0.0",
+  "description": "Gym Management System - Frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview"
+  }
+}
